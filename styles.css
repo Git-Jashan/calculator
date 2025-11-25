@@ -1,0 +1,41 @@
+h1{
+    text-align: center;
+    padding: 4px;
+}
+button{
+    width: 70px;
+    padding: 24px;
+    font-size: x-large;
+    color:black;
+}
+.btns{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.line{
+    display: flex;
+}
+.screen{
+    box-sizing: border-box;
+    height: 80px;
+    padding: 25px;
+    border: 2px;
+    border-style: solid;
+    width: 280px;
+    border-color: rgb(160, 160, 160);
+    font-size: x-large;
+    font-weight: 500;
+}
+.full{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1px;
+}
+#clear,#allClear{
+    width: 140px;
+}
